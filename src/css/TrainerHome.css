@@ -1,0 +1,59 @@
+
+.navbar-brand:hover {
+  color: #ffc107 !important; /* Bootstrap warning yellow */
+  text-shadow: 0 0 4px rgba(255, 255, 255, 0.8);
+}
+
+
+.offcanvas-title:hover {
+  color: #0d6efd; /* Bootstrap primary */
+}
+
+.nav-link {
+  transition: all 0.3s ease-in-out;
+  padding: 10px 14px;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  background-color: #4b5eff !important;
+  color: #fff !important;
+  transform: translateX(5px);
+}
+
+.active-link {
+  background-color: #ffffff !important;
+  color: #1a1a1a !important;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+/* css for trainer dashboard */
+.trainer-dashboard-title {
+  font-weight: 700;
+  letter-spacing: 1px;
+  position: relative;
+  animation: fadeIn 1s ease-in-out;
+  transition: all 0.3s ease;
+}
+
+.trainer-dashboard-title:hover {
+  color: #3246f3;
+  transform: scale(1.03);
+  text-shadow: 0 2px 8px rgba(75, 94, 255, 0.5);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

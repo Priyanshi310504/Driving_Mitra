@@ -1,0 +1,95 @@
+/* Hero Section */
+.facilities-hero {
+  text-align: center;
+  background: linear-gradient(135deg, #007bff20, #28a74520);
+  padding: 50px 20px 30px;
+  border-radius: 0 0 40px 40px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.facilities-heading {
+  font-size: 2.5rem;
+  color: #222;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.facilities-subheading {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Facilities Container */
+.facilities-container {
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Facility Cards */
+.facility-card {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.facility-card::before {
+  content: "";
+  position: absolute;
+  top: -60%;
+  left: -60%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0,0,0,0.05), transparent 70%);
+  transform: scale(0);
+  transition: transform 0.4s ease-in-out;
+}
+
+.facility-card:hover::before {
+  transform: scale(1);
+}
+
+.facility-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Facility Icon */
+.facility-icon {
+  font-size: 2.8rem;
+  padding: 15px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-bottom: 15px;
+  transition: transform 0.3s;
+}
+
+.facility-card:hover .facility-icon {
+  transform: rotate(10deg) scale(1.1);
+}
+
+.facility-title {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.facility-description {
+  font-size: 1rem;
+  color: #555;
+}
